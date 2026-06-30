@@ -27,11 +27,7 @@ No command line knowledge needed — everything is controlled through a clean GU
 
 ## 🖼️ Screenshot
 
-> _Add a screenshot or GIF of the app here to help users see it in action._
->
-> ```markdown
-> ![BulkRenamerPro Screenshot](screenshot.png)
-> ```
+![BulkRenamerPro Screenshot](./screenshot.png)
 
 ---
 
